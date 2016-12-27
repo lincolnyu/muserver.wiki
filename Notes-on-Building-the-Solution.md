@@ -14,4 +14,5 @@ All you need to do is create a folder named 'xiph' under the CodecLibs folder an
 2. CodecLibs\xiph\ogg\.git
 
 Then you need to build the FLAC.sln solution. This has to be done separately from the building of the main server solution unlike the MACLib as so far I haven't figured out a way to build the required flac project successfully from within the server solution. I'll appreciate it if anyone can tell me why. Since the MACLib project is already part of the solution it doesn't need to be built separately.
+
 The main solution is supposed to have already been set up such that the server project grabs required .lib files from both MACLib and flac projects library for symbol resolution (instead of copying it references those target lib files directly in these folder either way we need to make sure the above xiph projects need to be in the right places) and it also as its custom build step should copy the dlls from the codec libraries to the folder where the server runs.
