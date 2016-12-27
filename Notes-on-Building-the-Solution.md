@@ -1,3 +1,4 @@
+Prerequisites
 * To build the CODEC library you need to have [url:http://sourceforge.net/projects/nasm/|netwide assembler (NASM)] installed and properly set up with the Visual Studio IDE.
 * Most of the other prerequisites of the solution have been put in place except for the flac codec libraries which come in the form of a flac folder and an ogg folder that the flac part requires.
 * The LAME mp3 codec library has not yet been used and is reserved for future development of encoding WAV streams to mp3s to complete the transcoding from ape/flac to mp3.
@@ -7,7 +8,7 @@ flac and ogg can respectively be git from
 1. git://git.xiph.org/flac.git
 2. git://git.xiph.org/mirrors/ogg.git
 
-All one needs to do is create a folder named 'xiph' under the CodecLibs folder and clone the the above two libraries into two folders named 'ogg' and 'flac' under the 'xiph' folder. If they are git properly the contents should be placed right in these two folders. One way to verify this is ensure the hidden .git folder is at
+All you need to do is create a folder named 'xiph' under the CodecLibs folder and clone the the above two libraries into two folders named 'ogg' and 'flac' under the 'xiph' folder. If they are git properly the contents should be placed right in these two folders. One way to verify this is ensure the hidden .git folder is at
 
 1. CodecLibs\xiph\flac\.git
 2. CodecLibs\xiph\ogg\.git
